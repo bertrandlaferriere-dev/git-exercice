@@ -1,0 +1,9 @@
+Guide du projet Hello World
+===========================
+
+Ce projet sert à apprendre Git.
+
+Concepts couverts :
+- Commit
+- Branche
+- Merge
