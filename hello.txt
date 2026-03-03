@@ -1,2 +1,4 @@
 Bonjour le monde!
 Ceci est mon premier fichier dans Git.
+
+Mis à jour depuis la branche feature/ajout-doc.
